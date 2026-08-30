@@ -1,0 +1,6 @@
+{
+  "name": "GEBALIS VISION FLUXOS",
+  "description": "Ferramenta de consulta operacional de procedimentos de atendimento telefónico para a Linha Geral da GEBALIS, com navegação guiada por fluxos, validação RGPD e regras Salesforce/GIL.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
